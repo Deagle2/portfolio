@@ -25,38 +25,38 @@ function configuredDefault() {
 }
 
 const DEMOS = {
-  relief: {
-    map: 'public/textures/relief.jpg',
-    depth: 'public/textures/relief-depth.jpg',
+  vase: {
+    map: 'public/textures/vase.jpg',
+    depth: 'public/textures/vase-depth.jpg',
     setUniforms() {
-      depthSmoothing.percent = 0.6
-      uDisplacementScale.value = 0.905
-      uNormalScale.value = 0.86
-      uDetailScale.value = 0.83
-      uShadowIntensity.value = 0.55
-      uShadowSoftness.value = 0.164
-      pointLight.color.set('#ffcb8f')
-      pointLight.intensity = 3.4
-      pointLight.decay = 2.95
-      pointLight.position.z = 0.77
+      depthSmoothing.percent = 0.9
+      uDisplacementScale.value = 1.2
+      uNormalScale.value = 1.1
+      uDetailScale.value = 0.9
+      uShadowIntensity.value = 0.65
+      uShadowSoftness.value = 0.14
+      pointLight.color.set('#ffd2a1')
+      pointLight.intensity = 3.2
+      pointLight.decay = 3.0
+      pointLight.position.z = 0.9
       ambientLight.intensity = 0.05
     },
   },
-  elephant: {
-    map: 'public/textures/elephant.jpg',
-    depth: 'public/textures/elephant-depth.jpg',
+  cat: {
+    map: 'public/textures/cat.jpg',
+    depth: 'public/textures/cat-depth.jpg',
     setUniforms() {
-      depthSmoothing.percent = 1.1
-      uDisplacementScale.value = 1.35
-      uNormalScale.value = 1.25
-      uDetailScale.value = 1.1
-      uShadowIntensity.value = 0.7
-      uShadowSoftness.value = 0.12
-      pointLight.color.set('#e8e2d4')
-      pointLight.intensity = 3.8
-      pointLight.decay = 3.2
-      pointLight.position.z = 1.1
-      ambientLight.intensity = 0.06
+      depthSmoothing.percent = 0.7
+      uDisplacementScale.value = 1.4
+      uNormalScale.value = 1.1
+      uDetailScale.value = 0.7
+      uShadowIntensity.value = 0.5
+      uShadowSoftness.value = 0.16
+      pointLight.color.set('#fff0dd')
+      pointLight.intensity = 3.6
+      pointLight.decay = 3.1
+      pointLight.position.z = 1.0
+      ambientLight.intensity = 0.05
     },
   },
   mother: {
